@@ -25,7 +25,7 @@ Y, N, P = '<span class="yes">Oui</span>', '<span class="no">Non</span>', '<span 
 rows = [
     ("Code avec un agent IA (Claude Code)", N, Y, Y),
     ("Projet IA déployé en ligne", N, P, '<span class="yes">Findi</span>'),
-    ("Agent construit pour vos données eSIM", N, N, '<span class="yes">esim-agent</span>'),
+    ("Agent construit pour vos données eSIM", N, N, '<span class="yes">agent-e-sim</span>'),
     ("Supabase · Vercel · GitHub", P, Y, Y),
     ("SEO technique + GEO (AI Overviews, ChatGPT)", N, N, Y),
     ("Ads Meta & Google, e-commerce", N, N, Y),
