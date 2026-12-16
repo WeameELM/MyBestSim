@@ -1,0 +1,7 @@
+node_modules/
+cv_src/_cv_built.html
+__pycache__/
+.pytest_cache/
+rapport.json
+.env
+.vercel

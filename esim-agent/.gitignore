@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+rapport.json
+offres_brutes.json
+.env
