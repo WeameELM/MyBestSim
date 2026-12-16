@@ -4,7 +4,7 @@ site = sys.argv[1] if len(sys.argv) > 1 else "https://weame-mybestsim.vercel.app
 src = pathlib.Path(__file__).parent / "cv.html"
 html = src.read_text().replace("{{SITE_URL}}", site).replace("{{SITE_LABEL}}", site.replace("https://", ""))
 tmp = src.with_name("_cv_built.html"); tmp.write_text(html)
-out = pathlib.Path(__file__).parent.parent / "site" / "cv" / "Weame_EL_MOUTTAQUI_CV.pdf"
+out = pathlib.Path(__file__).parent.parent / "public" / "cv" / "Weame_EL_MOUTTAQUI_CV.pdf"
 out.parent.mkdir(parents=True, exist_ok=True)
 with sync_playwright() as p:
     import os

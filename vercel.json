@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "echo 'pas de dépendances'",
-  "buildCommand": "rm -rf dist && mkdir dist && cp -r site/. dist/",
-  "outputDirectory": "dist",
+  "installCommand": "true",
+  "buildCommand": "true",
+  "outputDirectory": "public",
   "cleanUrls": true
 }

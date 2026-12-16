@@ -21,7 +21,7 @@ Site conçu spécialement pour ma candidature au stage **Développeur Agents IA 
 ## Structure
 
 ```
-site/                 # ce qui est déployé sur Vercel
+public/               # ce qui est déployé sur Vercel
   index.html          # généré, ne pas modifier à la main
   vendor/             # three.js, qrcode-generator
   fonts/              # Bricolage Grotesque, JetBrains Mono
@@ -32,15 +32,15 @@ site_src/
 cv_src/
   cv.html             # le CV
   render.py           # HTML → PDF (Playwright)
-vercel.json           # site statique, servi depuis site/
+vercel.json           # site statique, servi depuis public/
 ```
 
 ## Lancer en local
 
 ```bash
 npm install                      # icônes Simple Icons et polices
-python3 site_src/build.py        # régénère site/index.html
-cd site && python3 -m http.server 8000
+python3 site_src/build.py        # régénère public/index.html
+cd public && python3 -m http.server 8000
 ```
 
 Ouvre http://localhost:8000 (passe par ce serveur, la 3D ne se charge pas en ouvrant le fichier directement).

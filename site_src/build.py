@@ -5,7 +5,7 @@ import json, os, re, html
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ICONS_DIR = os.path.join(HERE, "..", "node_modules", "simple-icons", "icons")
-OUT = os.path.join(HERE, "..", "site", "index.html")
+OUT = os.path.join(HERE, "..", "public", "index.html")
 
 def icon(slug, label, color=None):
     """Pastille d'appli : logo Simple Icons si dispo, sinon monogramme."""
